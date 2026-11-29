@@ -159,14 +159,14 @@ function renderNavigation(user, currentPage) {
   const brandHref = HOME_PAGE[user.role];
 
   const navbar = el("nav", { className: "navbar", attrs: { "aria-label": "Main" } }, [
-    el("a", { className: "navbar__brand", text: "RideMatch", attrs: { href: brandHref } }),
+    el("a", { className: "navbar__brand", text: "RouteWise", attrs: { href: brandHref } }),
     el("ul", { className: "navbar__links" }, [
       ...items.map(item => el("li", {}, [link(item, "navbar__link")])),
       el("li", {}, [logoutLink("navbar__link")])
     ])
   ]);
   const topbar = el("header", { className: "topbar" }, [
-    el("a", { className: "topbar__brand", text: "RideMatch", attrs: { href: brandHref } }),
+    el("a", { className: "topbar__brand", text: "RouteWise", attrs: { href: brandHref } }),
     logoutLink("topbar__action")
   ]);
   const bottom = el("nav", { className: "bottom-nav", attrs: { "aria-label": "Main" } },
