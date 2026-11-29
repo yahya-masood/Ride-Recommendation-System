@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Passenger dashboard - RideMatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body class="page">
+  <main class="page__body">
+    <div class="container">
+      <div class="page-header">
+        <h1>Passenger dashboard</h1>
+        <p class="page-header__sub">Request a ride and follow its status.</p>
+      </div>
+      <div id="messages"></div>
+
+      <div id="summary" class="card-grid"></div>
+      <div class="actions">
+        <a class="btn btn--primary" href="request-ride.html">Request a ride</a>
+        <a class="btn btn--secondary" href="my-requests.html">My requests</a>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="js/pages/passenger-dashboard.js"></script>
+</body>
+</html>

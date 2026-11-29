@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Request a ride - RideMatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body class="page">
+  <main class="page__body">
+    <div class="container container--form">
+      <div class="page-header">
+        <h1>Request a ride</h1>
+        <p class="page-header__sub">Choose pickup, drop-off, time and number of passengers.</p>
+      </div>
+      <div id="messages"></div>
+
+      <form class="card form" id="request-form" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="pickup">Pickup location</label>
+          <select class="form-control" id="pickup" name="pickup"></select>
+        <span id="pickup-error" class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="dropoff">Drop-off location</label>
+          <select class="form-control" id="dropoff" name="dropoff"></select>
+        <span id="dropoff-error" class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="time">Preferred pickup time</label>
+          <input class="form-control" id="time" name="time" type="datetime-local" required>
+        <span id="time-error" class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="count">Number of passengers</label>
+          <input class="form-control" id="count" name="count" type="number" min="1" step="1" value="1" inputmode="numeric" required>
+        <span id="count-error" class="form-error"></span>
+        </div>
+
+        <button class="btn btn--primary btn--block" type="submit">Submit request</button>
+      </form>
+    </div>
+  </main>
+  <script type="module" src="js/pages/request-ride.js"></script>
+</body>
+</html>
