@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Register - RideMatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body class="page">
+  <main class="page__body">
+    <div class="container container--auth">
+      <div class="stack stack--sm text-center">
+        <span class="brand">RideMatch</span>
+        <p class="text-secondary">Create a driver or passenger account</p>
+      </div>
+      <div id="messages"></div>
+
+      <form class="card form" id="register-form" novalidate>
+        <h1 class="card__title">Register</h1>
+        <div class="form-group">
+          <label class="form-label" for="role">I am a</label>
+          <select class="form-control" id="role" name="role"><option value="Passenger">Passenger</option><option value="Driver">Driver</option></select>
+        <span id="role-error" class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="name">Name</label>
+          <input class="form-control" id="name" name="name" type="text" autocomplete="name" required>
+        <span id="name-error" class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="password">Password</label>
+          <input class="form-control" id="password" name="password" type="password" autocomplete="new-password" required>
+          <span class="form-hint">At least 6 characters.</span>
+        <span id="password-error" class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="password2">Confirm password</label>
+          <input class="form-control" id="password2" name="password2" type="password" autocomplete="new-password" required>
+        <span id="password2-error" class="form-error"></span>
+        </div>
+
+        <div id="driver-fields" class="form" hidden>
+        <div class="form-group">
+          <label class="form-label" for="fuel">Vehicle fuel efficiency (km per litre)</label>
+          <input class="form-control" id="fuel" name="fuel" type="number" min="0" step="0.1" inputmode="decimal">
+        <span id="fuel-error" class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="seats">Vehicle seats (optional)</label>
+          <input class="form-control" id="seats" name="seats" type="number" min="1" step="1" inputmode="numeric">
+        <span id="seats-error" class="form-error"></span>
+        </div>
+
+        </div>
+        <button class="btn btn--primary btn--block" type="submit">Create account</button>
+      </form>
+      <p class="text-center text-small">Already registered? <a href="login.html">Log in</a></p>
+    </div>
+  </main>
+  <script type="module" src="js/pages/register.js"></script>
+</body>
+</html>
